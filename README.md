@@ -72,6 +72,22 @@ Key capabilities:
 3. Use `scheduled-workflows` for recurring automations
 4. Use `skill-orchestrator` when work spans multiple skills or new-skill decisions
 
+
+## Onboarding and operational docs
+
+Start here if this is your first time adopting the suite:
+
+- [Getting Started](./docs/GETTING_STARTED.md)
+- [Skill Examples](./docs/SKILL_EXAMPLES.md)
+- [Anti-Patterns](./docs/ANTI_PATTERNS.md)
+- [Cross-Skill Playbook](./docs/CROSS_SKILL_PLAYBOOK.md)
+- [First Adoption Checklist](./checklists/FIRST_ADOPTION_CHECKLIST.md)
+
+Reusable starter files:
+
+- [MANIFEST template](./templates/MANIFEST.template.md)
+- [Scheduled workflow template](./templates/SCHEDULED_WORKFLOW.template.md)
+
 ## Installation / Use
 
 This repository is a **skill suite repository**, not a single packaged `.skill`.
